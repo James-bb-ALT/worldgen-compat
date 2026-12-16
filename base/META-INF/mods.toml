@@ -1,0 +1,32 @@
+modLoader = "lowcodefml"
+loaderVersion = "[40,)"
+license = "MIT"
+showAsResourcePack = false
+
+[[mods]]
+modId = "worldgen_compat"
+version = "2.0.0"
+displayName = "Worldgen Compat"
+description = "Burrowers villages, dragon roosts and biome-aware creature habitats for Optimized fps."
+
+[[dependencies.worldgen_compat]]
+modId = "burrowers"
+mandatory = true
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.worldgen_compat]]
+modId = "regions_unexplored"
+mandatory = false
+versionRange = "[0.5,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.worldgen_compat]]
+modId = "terralith"
+mandatory = false
+versionRange = "[2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+

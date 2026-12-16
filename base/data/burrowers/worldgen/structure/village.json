@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "burrowers:village",
+  "size": 7,
+  "max_distance_from_center": 116,
+  "spawn_overrides": {},
+  "step": "underground_structures",
+  "terrain_adaptation": "bury",
+  "start_height": {
+    "absolute": -100
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "biomes": "#burrowers:has_structure/village",
+  "use_expansion_hack": false
+}
